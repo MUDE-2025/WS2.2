@@ -1,4 +1,4 @@
-# Workshop 2.2
+# Workshop 2.2: More Support
 
 *[CEGM1000 MUDE](http://mude.citg.tudelft.nl/)*
 
