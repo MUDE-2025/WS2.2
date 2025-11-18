@@ -1,11 +1,8 @@
 # Workshop 2.2: More Support
 
-*[CEGM1000 MUDE](http://mude.citg.tudelft.nl/)*
 
-*Written by: `<author(s)>`*
+*Due: `Wednesday, November 19th, 2025`*
 
-*Due: `<day of week>`, `<month>` `<day>`, `<year>`.*
+In this workshop, you will be working on the 1D case of an elastically supported rod. 
 
-`<This repository contains source file for the assignment and will be used a source for student repositories and in the workbook. Replace this README with appropriate information describing the file types>`
-
-> Copyright 2025 MUDE, Delft University of Technology. This work is licensed under a CC BY 4.0 License
+> By Frans van der Meer, Delft University of Technology. CC BY 4.0, more info on the Credits page of Workbook.
